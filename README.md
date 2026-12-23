@@ -1419,16 +1419,16 @@ The physical TrueNAS server integrated into this environment was originally depl
 
 That project established the storage infrastructure that was subsequently incorporated into Backrooms.local as a domain-integrated company file server.
 
-[View Project 01: Secure TrueNAS Home NAS Deployment](PREVIOUS_PROJECT_URL)
+[View Project 01: Secure TrueNAS Home NAS Deployment](https://github.com/whoami-tylerjackson01/Secure-TrueNAS-Home-NAS-Deployment/blob/main/README.md)
 
 ---
 
 ## Project Navigation
 
 <p align="center">
-  <a href="NEXT_PROJECT_URL">Next Project: Backup Linux File Server ➡</a>
+  <a href="https://github.com/whoami-tylerjackson01/Backup-Linux-File-Server">Next Project: Backup Linux File Server ➡</a>
 </p>
 
 <p align="center">
-  <a href="PORTFOLIO_URL">⬅ Return to Main Portfolio</a>
+  <a href="https://github.com/whoami-tylerjackson01/whoami-tylerjackson01/blob/main/README.md">⬅ Return to Main Portfolio</a>
 </p>
